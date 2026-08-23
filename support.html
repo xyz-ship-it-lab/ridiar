@@ -41,7 +41,7 @@
     <p class="toc-label">カテゴリー</p>
     <ol>
       <li><a href="#general">アプリ全般</a></li>
-      <li><a href="#nav">ナビゲーション</a></li>
+      <li><a href="#tracking">ツーリング記録</a></li>
       <li><a href="#group">位置共有・グループ</a></li>
       <li><a href="#ar">AR機能</a></li>
       <li><a href="#badge">ライダー交換バッジ</a></li>
@@ -62,13 +62,18 @@
 
       <details class="faq-item">
         <summary class="faq-q">RIDIARはどんなアプリですか？<span class="plus">+</span></summary>
-        <div class="faq-a"><p>バイク仲間とのツーリングを、より楽しく安全にするためのアプリです。仲間との位置共有、音声ナビゲーション、マスコットと出会えるAR機能、ツーリング記録の保存、複数の目的地をまとめて案内する周遊プラン、旅先で出会ったライダーとのバッジ交換など、ツーリングをより楽しむための機能をまとめて利用できます。</p></div>
+        <div class="faq-a"><p>バイク仲間とのツーリングを、より楽しく安全にするためのアプリです。仲間との位置共有、マスコットと出会えるAR機能、ツーリング記録の保存、旅先で出会ったライダーとのバッジ交換など、ツーリングをより楽しむための機能をまとめて利用できます。</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">目的地までの道案内(ナビ)はできますか？<span class="plus">+</span></summary>
+        <div class="faq-a"><p>本アプリには、道案内(ナビゲーション)機能はございません。目的地までの道順は、お使いのカーナビや、他のナビアプリと合わせてご利用ください。RIDIARは、仲間との位置共有や、ツーリングの記録・思い出づくりに特化したアプリです。</p></div>
       </details>
 
       <details class="faq-item">
         <summary class="faq-q">利用は無料ですか？<span class="plus">+</span></summary>
         <div class="faq-a">
-          <p>ナビゲーション機能(ルート案内・音声案内)、周遊プラン、ツーリング記録、ライダー交換バッジは、無料でご利用いただけます。</p>
+          <p>ツーリング記録、ライダー交換バッジは、無料でご利用いただけます。</p>
           <p>グループでの位置共有、AR機能でのマスコット撮影については、初回登録から1ヶ月間無料でお試しいただけます。無料期間終了後は、サブスクリプション(月額190円 / 年額1990円)へのご登録が必要です。</p>
         </div>
       </details>
@@ -76,7 +81,7 @@
       <details class="faq-item">
         <summary class="faq-q">無料で使える機能と、有料の機能はどう違いますか？<span class="plus">+</span></summary>
         <div class="faq-a">
-          <p><strong class="emph">無料で使える機能:</strong> ナビゲーション(ルート案内・音声案内)、周遊プラン、ツーリング記録、ライダー交換バッジ。</p>
+          <p><strong class="emph">無料で使える機能:</strong> ツーリング記録、ライダー交換バッジ。</p>
           <p><strong class="emph">サブスクリプションが必要な機能:</strong> グループの作成・参加、仲間とのリアルタイム位置共有、ARタブでのマスコットとの出会い・撮影(図鑑は、AR機能で撮影した記録を振り返るための機能のため、実質的にサブスクリプションが必要です)。</p>
         </div>
       </details>
@@ -92,37 +97,17 @@
       </details>
     </section>
 
-    <section id="nav">
-      <h2 class="faq-group-title">ナビゲーション機能について</h2>
-
-      <details class="faq-item">
-        <summary class="faq-q">目的地はどうやって指定しますか？<span class="plus">+</span></summary>
-        <div class="faq-a"><p>ホーム画面から住所や施設名で検索し、候補から選んで目的地に設定できます。あらかじめ決まったスポットのリストからではなく、行きたい場所を自由に検索できます。</p></div>
-      </details>
-
-      <details class="faq-item">
-        <summary class="faq-q">ナビの音声案内はどのように行われますか？<span class="plus">+</span></summary>
-        <div class="faq-a"><p>分岐の手前で自動的に音声で案内します。分岐が近い区間が続く市街地では2段階(300m/100m手前)、峠道など分岐間隔が広い場所では1段階(500m手前)で案内するよう自動的に切り替わります。</p></div>
-      </details>
-
-      <details class="faq-item">
-        <summary class="faq-q">ルートを外れてしまった場合はどうなりますか？<span class="plus">+</span></summary>
-        <div class="faq-a"><p>ルートから一定距離(約90m)以上外れた状態が数秒続くと、自動的にルートを再計算します。</p></div>
-      </details>
-
-      <details class="faq-item">
-        <summary class="faq-q">走行中に画面を見る必要がありますか？<span class="plus">+</span></summary>
-        <div class="faq-a"><p>基本的に音声案内で完結する設計にしていますが、<strong class="emph">運転中の画面注視は絶対にお控えください。</strong>停車時に画面で経路を確認いただくことを想定しています。</p></div>
-      </details>
-
-      <details class="faq-item">
-        <summary class="faq-q">複数の目的地をまとめて回ることはできますか？<span class="plus">+</span></summary>
-        <div class="faq-a"><p>はい。「周遊プラン」機能を使うと、複数の立ち寄り先をまとめて設定し、1回のナビで順番に案内できます。目的地を選ぶ画面の「周遊」タブから作成できます。到着するたびに、自動的に次の目的地への案内に切り替わります。<strong class="emph">この機能は無料でご利用いただけます。</strong></p></div>
-      </details>
+    <section id="tracking">
+      <h2 class="faq-group-title">ツーリング記録について</h2>
 
       <details class="faq-item">
         <summary class="faq-q">走った距離や時間は記録されますか？<span class="plus">+</span></summary>
-        <div class="faq-a"><p>はい。ナビを使ってツーリングすると、走行距離・時間・実際に走ったルートが自動的に記録されます。「設定」タブの「ツーリング記録」から、過去の記録を振り返ることができます。記録は<strong class="emph">この端末にのみ保存され、外部には送信されません。</strong>この機能は無料でご利用いただけます。</p></div>
+        <div class="faq-a"><p>はい。「ツーリング記録」画面の「記録を開始」ボタンを押すと、走行距離・時間・実際に走ったルートが自動的に記録されます。「記録を終了」を押すと保存されます。過去の記録は、「設定」タブの「ツーリング記録」から振り返ることができます。記録は<strong class="emph">この端末にのみ保存され、外部には送信されません。</strong>この機能は無料でご利用いただけます。</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">短い距離でも記録されますか？<span class="plus">+</span></summary>
+        <div class="faq-a"><p>走行距離が50m未満の場合は、記録として保存されません。目的のない、短い移動を記録として残さないための仕様です。</p></div>
       </details>
     </section>
 
